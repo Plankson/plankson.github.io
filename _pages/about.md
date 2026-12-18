@@ -40,8 +40,10 @@ Please feel free to contact me via [**yunpeng.qing.cs@gmail.com**](mailto:yunpen
 
 <p class="publication-note">* Equal contribution.</p>
 
-<div class="paper-box" id="pf-rl"><div class="paper-box-image"><div><div class="badge">ICLR 2027</div><img src="/images/pf-rl.png" alt="PF-RL framework: progress field learning and policy optimization for VLA models" loading="lazy" width="1122" height="577"></div></div>
+<div class="paper-box" id="pf-rl"><div class="paper-box-image"><div><img src="/images/pf-rl.png" alt="PF-RL framework: progress field learning and policy optimization for VLA models" loading="lazy" width="1122" height="577"></div></div>
 <div class="paper-box-text" markdown="1">
+
+<div class="badge">ICLR 2027</div>
 
 **PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models**
 
@@ -51,8 +53,10 @@ Please feel free to contact me via [**yunpeng.qing.cs@gmail.com**](mailto:yunpen
 </div>
 </div>
 
-<div class="paper-box" id="policy-plasticity"><div class="paper-box-image"><div><div class="badge">ICLR 2027</div><img src="/images/policy-plasticity.png" alt="REFIT framework: offline training, policy distillation, and online adaptation" loading="lazy" width="1200" height="494"></div></div>
+<div class="paper-box" id="policy-plasticity"><div class="paper-box-image"><div><img src="/images/policy-plasticity.png" alt="REFIT framework: offline training, policy distillation, and online adaptation" loading="lazy" width="1200" height="494"></div></div>
 <div class="paper-box-text" markdown="1">
+
+<div class="badge">ICLR 2027</div>
 
 **Policy Plasticity Matters in Offline-to-Online Reinforcement Learning: Refitting Offline Policies for Online Adaptation**
 
@@ -62,8 +66,10 @@ Yuheng Huang<sup>*</sup>, **Yunpeng Qing**<sup>*</sup> <span class="paper-role">
 </div>
 </div>
 
-<div class="paper-box" id="ace-cap"><div class="paper-box-image"><div><div class="badge badge-report">Technical Report · 2026</div><img src="/images/ace-cap-0.png" alt="ACE-CaP-0 framework for experience-driven code-as-policies" loading="lazy" width="100%"></div></div>
+<div class="paper-box" id="ace-cap"><div class="paper-box-image"><div><img src="/images/ace-cap-0.png" alt="ACE-CaP-0 framework for experience-driven code-as-policies" loading="lazy" width="100%"></div></div>
 <div class="paper-box-text" markdown="1">
+
+<div class="badge badge-report">Technical Report · 2026</div>
 
 **ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience**
 
@@ -73,8 +79,10 @@ ACE-CaP Team &nbsp; <span class="paper-role">Core Contributor</span>
 </div>
 </div>
 
-<div class="paper-box" id="actfield"><div class="paper-box-image"><div><div class="badge badge-preprint">Preprint · 2026</div><img src="/images/actfield.png" alt="ActField framework: reference-conditioned representations and continuous-time action dynamics" loading="lazy" width="1200" height="619"></div></div>
+<div class="paper-box" id="actfield"><div class="paper-box-image"><div><img src="/images/actfield.png" alt="ActField framework: reference-conditioned representations and continuous-time action dynamics" loading="lazy" width="1200" height="619"></div></div>
 <div class="paper-box-text" markdown="1">
+
+<div class="badge badge-preprint">Preprint · 2026</div>
 
 **ActField: Learning Action Effects as Continuous-Time Latent Dynamics**
 
@@ -84,8 +92,10 @@ ACE-CaP Team &nbsp; <span class="paper-role">Core Contributor</span>
 </div>
 </div>
 
-<div class="paper-box" id="extoken"><div class="paper-box-image"><div><div class="badge badge-preprint">Preprint · 2026</div><img src="/images/extoken.png" alt="ExToken framework for structured exploration in VLA reinforcement fine-tuning" loading="lazy" width="1200" height="601"></div></div>
+<div class="paper-box" id="extoken"><div class="paper-box-image"><div><img src="/images/extoken.png" alt="ExToken framework for structured exploration in VLA reinforcement fine-tuning" loading="lazy" width="1200" height="601"></div></div>
 <div class="paper-box-text" markdown="1">
+
+<div class="badge badge-preprint">Preprint · 2026</div>
 
 **ExToken: Structured Exploration for Efficient Vision-Language-Action Reinforcement Fine-tuning**
 
@@ -95,8 +105,10 @@ Yilun Kong, **Yunpeng Qing**, Guozheng Ma, Haoyu Wang, Li Shen, Zhi Hou, Dacheng
 </div>
 </div>
 
-<div class="paper-box" id="bitrajdiff"><div class="paper-box-image"><div><div class="badge">ICML 2026</div><img src="/images/bitrajdiff.png" alt="BiTrajDiff framework for bidirectional trajectory generation" loading="lazy" width="100%"></div></div>
+<div class="paper-box" id="bitrajdiff"><div class="paper-box-image"><div><img src="/images/bitrajdiff.png" alt="BiTrajDiff framework for bidirectional trajectory generation" loading="lazy" width="100%"></div></div>
 <div class="paper-box-text" markdown="1">
+
+<div class="badge">ICML 2026</div>
 
 **BiTrajDiff: Bidirectional Trajectory Generation with Diffusion Models for Offline Reinforcement Learning**
 
@@ -106,8 +118,10 @@ Yilun Kong, **Yunpeng Qing**, Guozheng Ma, Haoyu Wang, Li Shen, Zhi Hou, Dacheng
 </div>
 </div>
 
-<div class="paper-box" id="csirl"><div class="paper-box-image"><div><div class="badge">IEEE TITS 2025</div><img src="/images/csirl.png" alt="CSIRL framework for curricular subgoals in inverse reinforcement learning" loading="lazy" width="100%"></div></div>
+<div class="paper-box" id="csirl"><div class="paper-box-image"><div><img src="/images/csirl.png" alt="CSIRL framework for curricular subgoals in inverse reinforcement learning" loading="lazy" width="100%"></div></div>
 <div class="paper-box-text" markdown="1">
+
+<div class="badge">IEEE TITS 2025</div>
 
 **Curricular Subgoals for Inverse Reinforcement Learning**
 
@@ -117,8 +131,10 @@ Shunyu Liu<sup>*</sup>, **Yunpeng Qing**<sup>*</sup>, Shuqi Xu, Hongyan Wu, Jian
 </div>
 </div>
 
-<div class="paper-box" id="a2po"><div class="paper-box-image"><div><div class="badge">NeurIPS 2024</div><img src="/images/a2po.png" alt="A2PO framework for advantage-aware offline reinforcement learning" loading="lazy" width="100%"></div></div>
+<div class="paper-box" id="a2po"><div class="paper-box-image"><div><img src="/images/a2po.png" alt="A2PO framework for advantage-aware offline reinforcement learning" loading="lazy" width="100%"></div></div>
 <div class="paper-box-text" markdown="1">
+
+<div class="badge">NeurIPS 2024</div>
 
 **A2PO: Towards Effective Offline Reinforcement Learning from an Advantage-aware Perspective**
 

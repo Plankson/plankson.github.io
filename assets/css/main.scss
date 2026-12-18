@@ -134,12 +134,11 @@ h1:before, .anchor:before {
 }
 
 .badge {
-    padding-left: 1rem;
-    padding-right: 1rem;
-    position: absolute;
-    top: .5em;
-    left: -.5em;
-    z-index: 1;
+    display: inline-block;
+    padding: .15em .8em;
+    margin-bottom: .65em;
+    border-radius: 3px;
+    line-height: 1.4;
     color: white;
     background-color: #00369f;
     font-size: .8em;
