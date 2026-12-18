@@ -56,7 +56,7 @@ Please feel free to contact me via [**yunpeng.qing.cs@gmail.com**](mailto:yunpen
 
 **Policy Plasticity Matters in Offline-to-Online Reinforcement Learning: Refitting Offline Policies for Online Adaptation**
 
-Yuheng Huang<sup>*</sup>, **Yunpeng Qing**<sup>*</sup> <span class="paper-role">Project Lead</span>, Yixiao Chi, Yilun Kong, Changqing Zou
+Yuheng Huang<sup>*</sup>, **Yunpeng Qing**<sup>*</sup> <span class="paper-role">(Project Lead)</span>, Yixiao Chi, Yilun Kong, Changqing Zou
 
 [[Paper]](https://arxiv.org/abs/2609.33127)
 </div>
