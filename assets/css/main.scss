@@ -41,6 +41,7 @@
 @import "print";
 
 .paper-box {
+    scroll-margin-top: 5em;
     display: flex;
     justify-content: left;
     align-items: center;
@@ -99,6 +100,29 @@
 
 }
 
+.paper-role {
+    color: #d62728;
+    font-size: 0.85em;
+    font-style: italic;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.page__content .publication-note {
+    color: #687078;
+    font-size: 0.9em;
+}
+
+.earlier-news {
+    margin: 0.75em 0 1.5em;
+
+    summary {
+        cursor: pointer;
+        color: #687078;
+        font-size: 0.9em;
+    }
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
@@ -119,4 +143,12 @@ h1:before, .anchor:before {
     color: white;
     background-color: #00369f;
     font-size: .8em;
+}
+
+.badge-report {
+    background-color: #67594b;
+}
+
+.badge-preprint {
+    background-color: #59636f;
 }
