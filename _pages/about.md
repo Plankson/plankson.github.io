@@ -38,7 +38,7 @@ Please feel free to contact me via [**yunpeng.qing.cs@gmail.com**](mailto:yunpen
 
 # 📝 Selected Publications
 
-<p class="publication-note">* Equal contribution. &nbsp; <a href="https://scholar.google.com/citations?user=-RvDl44AAAAJ&amp;hl=en">Google Scholar</a> · <a href="/files/CV.pdf">CV</a></p>
+<p class="publication-note">* Equal contribution.</p>
 
 <div class="paper-box" id="pf-rl"><div class="paper-box-image"><div><div class="badge">ICLR 2027</div><img src="/images/pf-rl.png" alt="PF-RL framework: progress field learning and policy optimization for VLA models" loading="lazy" width="1122" height="577"></div></div>
 <div class="paper-box-text" markdown="1">
